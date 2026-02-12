@@ -40,9 +40,9 @@ if _missing_packages:
     for pkg in _missing_packages:
         print(f"  - {pkg}", file=sys.stderr)
     print(f"\nInstalliere mit:", file=sys.stderr)
-    print(f"  pip install {' '.join(_missing_packages)}", file=sys.stderr)
+    print(f"  pip3 install {' '.join(_missing_packages)}", file=sys.stderr)
     print(f"\nOder:", file=sys.stderr)
-    print(f"  pip install openpyxl pillow", file=sys.stderr)
+    print(f"  pip3 install openpyxl pillow", file=sys.stderr)
     print("=" * 50, file=sys.stderr)
     sys.exit(1)
 
