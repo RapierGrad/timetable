@@ -1,4 +1,7 @@
 # Stundenplangenerator
+
+Webanwendung: https://raw.githack.com/RapierGrad/timetable/main/stundenplan.html
+
 ## Installation
 1. Python installieren: https://www.python.org/downloads/
 2. Python-Skript herunterladen: https://github.com/RapierGrad/timetable/blob/main/stundenplan.py
