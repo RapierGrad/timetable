@@ -9,5 +9,5 @@
   2. Programme/Python-Ordner/Python Launcher --> Öffnen
 
 ## Verwendung
-1. Input Excel Datei auswählen
-2. Output Excel Datei auswählen
+1. Input Excel-Datei auswählen
+2. Output Excel-Datei auswählen
